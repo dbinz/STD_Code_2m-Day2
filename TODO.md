@@ -1,0 +1,3 @@
+- [x] Edit tablet.css to add more responsive styles for tablets (e.g., adjust padding, font sizes, image sizes)
+- [ ] Edit mobile.css to add responsive styles for mobile devices (e.g., stack layout vertically, adjust fonts, hide elements if needed)
+- [ ] Verify the changes by checking the files
